@@ -1,0 +1,60 @@
+@use '../utilities/variables' as v;
+
+// Navegación
+.navbar-search-container {
+    display: flex;
+    align-items: center;
+    background-color: v.$color-bg-navbar;
+    z-index: 100;
+    width: 100%;
+
+    .navbar {
+        flex: 1;
+        background-color: v.$color-bg-navbar !important;
+        z-index: 100;
+    }
+}
+
+.navbar-nav .nav-link {
+    color: v.$color-text-dark !important;
+    font-family: v.$font-primary;
+    font-weight: 500;
+    padding: 10px 20px !important;
+    margin: 0 5px;
+    border-radius: 10px;
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+    position: relative;
+    background-color: v.$color-btn-light !important;
+    border: none;
+
+    &:hover {
+        transform: translateY(-5px);
+        background-color: v.$color-header !important;
+        color: v.$color-text-light !important;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    &.active {
+        background-color: v.$color-header !important;
+        color: v.$color-text-light !important;
+
+        &:hover {
+            transform: translateY(-5px);
+            background-color: v.$color-header !important;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+    }
+}
+
+@media (max-width: 991px) {
+    .navbar-search-container {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+
+        .navbar {
+            flex: 0 0 auto;
+        }
+    }
+}
+

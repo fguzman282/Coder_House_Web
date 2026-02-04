@@ -1,0 +1,19 @@
+@use '../utilities/variables' as v;
+
+// Footer
+footer {
+    background-color: v.$color-header;
+    color: v.$color-text-light;
+    padding: 30px 20px;
+    text-align: center;
+    margin-top: auto;
+
+    p {
+        margin: 0;
+        font-family: v.$font-primary;
+        font-weight: 400;
+        letter-spacing: 0.5px;
+        font-size: 14px;
+    }
+}
+

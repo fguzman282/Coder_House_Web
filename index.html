@@ -13,28 +13,37 @@
 </head>
 <body>
 <header>
-    <img src="img/logos_icons/logo_icon.png" alt="Argentina Racing Parts Logo" class="header-logo">
-    <h1>Argentina Racing Parts</h1>
-</header>
-<!-- Los nombres de los archivos en minúscula no espaciados "carpeta-imagenes carpeta_imagenes"      -->
-<!-- WIP por ahí le metemos un par de solapitas más, vamos a iterar las que tenemos hoy y luego vemos.-->
-
-<nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
-    <div class="container-fluid">
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Alternar navegación">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-        <div class="navbar-nav">
-          <a class="nav-link active" aria-current="page" href="#">Inicio</a>
-          <a class="nav-link" href="./pages/productos.html">Productos</a>
-          <a class="nav-link" href="./pages/servicios.html">Servicios</a>
-          <a class="nav-link" href="./pages/contacto.html">contacto</a>
-        </div>
-      </div>
+    <div class="header-content">
+        <img src="img/logos_icons/logo_icon.png" alt="Argentina Racing Parts Logo" class="header-logo">
+        <h1>Argentina Racing Parts</h1>
     </div>
-  </nav>
 </header>
+
+<div class="navbar-search-container sticky-top">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Alternar navegación">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav">
+              <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+              <a class="nav-link" href="./pages/productos.html">Productos</a>
+              <a class="nav-link" href="./pages/servicios.html">Servicios</a>
+              <a class="nav-link" href="./pages/contacto.html">contacto</a>
+            </div>
+          </div>
+        </div>
+    </nav>
+    
+    <section class="buscador-section">
+        <div class="buscador-grid">
+            <input type="text" class="buscador-input" placeholder="Buscar productos...">
+            <button type="button" class="buscador-btn">Buscador</button>
+        </div>
+    </section>
+</div>
+
 <main> 
 <!-- WIP Acá quiero que sea un carrete ofertas, nuevos, relevantes.-->
 

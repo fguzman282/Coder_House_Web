@@ -1,0 +1,86 @@
+@use '../utilities/variables' as v;
+
+// Cards de productos
+.section-productos {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    background-color: v.$color-bg-light;
+    padding: 20px;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+
+    h2 {
+        font-family: v.$font-primary;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+        grid-column: 1 / -1;
+    }
+
+    .card {
+        width: 100%;
+        max-width: none;
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+
+        &-img-top {
+            flex-shrink: 0;
+            object-fit: contain;
+            height: 200px;
+            padding: 10px;
+        }
+
+        &-body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            flex-grow: 1;
+            text-align: center;
+        }
+    }
+}
+
+.card-title {
+    font-family: v.$font-primary;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-align: center !important;
+}
+
+.card-text {
+    text-align: center !important;
+}
+
+.card-new {
+    position: relative;
+}
+
+.new-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: v.$color-badge;
+    color: v.$color-text-light;
+    padding: 5px 15px;
+    border-radius: 4px;
+    font-weight: bold;
+    z-index: 10;
+}
+
+@media (min-width: 576px) {
+    .section-productos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 992px) {
+    .section-productos {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+

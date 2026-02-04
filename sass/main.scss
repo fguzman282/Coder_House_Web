@@ -1,0 +1,23 @@
+// UTILITIES
+// Variables y herramientas
+@use 'utilities/variables' as v;
+
+// BASE
+// Reset y tipografía base
+@use 'base/reset';
+@use 'base/typography';
+
+// COMPONENTS
+// Componentes reutilizables
+@use 'components/nav';
+@use 'components/buscador';
+@use 'components/card';
+@use 'components/whatsapp';
+@use 'components/contacto';
+
+// LAYOUT
+// Secciones grandes
+@use 'layout/header';
+@use 'layout/main';
+@use 'layout/footer';
+

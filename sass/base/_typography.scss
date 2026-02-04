@@ -1,0 +1,7 @@
+@use '../utilities/variables' as v;
+
+// Tipografía base
+body {
+    font-family: v.$font-primary;
+}
+
