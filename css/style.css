@@ -12,40 +12,43 @@ body {
   display: flex;
   align-items: center;
   background-color: #e0e0e0;
+  position: sticky;
+  top: 0;
   z-index: 100;
   width: 100%;
 }
 .navbar-search-container .navbar {
   flex: 1;
-  background-color: #e0e0e0 !important;
+  position: relative;
   z-index: 100;
+  background-color: #e0e0e0;
 }
 
-.navbar-nav .nav-link {
-  color: #333 !important;
+.navbar-search-container .navbar-nav .nav-link {
+  color: #333;
   font-family: "Orbitron", sans-serif;
   font-weight: 500;
-  padding: 10px 20px !important;
+  padding: 10px 20px;
   margin: 0 5px;
   border-radius: 10px;
   transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
   position: relative;
-  background-color: #c0c0c0 !important;
+  background-color: #c0c0c0;
   border: none;
 }
-.navbar-nav .nav-link:hover {
-  transform: translateY(-5px);
-  background-color: #333 !important;
-  color: #fff !important;
+.navbar-search-container .navbar-nav .nav-link:hover {
+  transform: translateY(-2px);
+  background-color: #333;
+  color: #fff;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
 }
-.navbar-nav .nav-link.active {
-  background-color: #333 !important;
-  color: #fff !important;
+.navbar-search-container .navbar-nav .nav-link.active {
+  background-color: #333;
+  color: #fff;
 }
-.navbar-nav .nav-link.active:hover {
-  transform: translateY(-5px);
-  background-color: #333 !important;
+.navbar-search-container .navbar-nav .nav-link.active:hover {
+  transform: translateY(-2px);
+  background-color: #333;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
 }
 
@@ -108,14 +111,14 @@ body {
   color: #333;
 }
 .buscador-btn:hover {
-  transform: translateY(-10px);
+  transform: translateY(-2px);
   background-color: #333;
   color: #fff;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
 }
 .buscador-btn:active {
   background-color: #333;
-  transform: translateY(-5px);
+  transform: translateY(0);
 }
 
 @media (max-width: 991px) {
@@ -251,8 +254,8 @@ body {
 }
 
 .contacto-image {
-  grid-column: 1;
   height: 100%;
+  min-height: 250px;
   display: flex;
   align-items: stretch;
 }
@@ -263,8 +266,8 @@ body {
 }
 
 .contacto-map {
-  grid-column: 2;
   height: 100%;
+  min-height: 300px;
   display: flex;
   align-items: stretch;
 }
@@ -302,7 +305,7 @@ body {
 }
 header {
   display: flex;
-  height: 10vh;
+  min-height: 80px;
   justify-content: center;
   align-items: center;
   background-color: #333;
@@ -349,19 +352,22 @@ main {
 
 @media (max-width: 500px) {
   .carousel-item img {
-    height: 14vh;
+    min-height: 180px;
+    height: 180px;
     object-fit: cover;
   }
 }
 @media (min-width: 501px) and (max-width: 768px) {
   .carousel-item img {
-    height: 32vh;
+    min-height: 280px;
+    height: 280px;
     object-fit: cover;
   }
 }
 @media (min-width: 769px) {
   .carousel-item img {
-    height: 40vh;
+    min-height: 400px;
+    height: 400px;
     object-fit: cover;
   }
 }

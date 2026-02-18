@@ -14,8 +14,8 @@
 }
 
 .contacto-image {
-    grid-column: 1;
     height: 100%;
+    min-height: 250px;
     display: flex;
     align-items: stretch;
 
@@ -27,8 +27,8 @@
 }
 
 .contacto-map {
-    grid-column: 2;
     height: 100%;
+    min-height: 300px;
     display: flex;
     align-items: stretch;
 

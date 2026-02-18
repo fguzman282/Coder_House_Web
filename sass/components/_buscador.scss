@@ -51,7 +51,7 @@
     color: v.$color-text-dark;
 
     &:hover {
-        transform: translateY(-10px);
+        transform: translateY(-2px);
         background-color: v.$color-header;
         color: v.$color-text-light;
         box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
@@ -59,7 +59,7 @@
 
     &:active {
         background-color: v.$color-header;
-        transform: translateY(-5px);
+        transform: translateY(0);
     }
 }
 

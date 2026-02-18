@@ -3,7 +3,7 @@
 // Header
 header {
     display: flex;
-    height: v.$header-height;
+    min-height: v.$header-min-height;
     justify-content: center;
     align-items: center;
     background-color: v.$color-header;

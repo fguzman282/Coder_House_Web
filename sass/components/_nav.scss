@@ -5,42 +5,45 @@
     display: flex;
     align-items: center;
     background-color: v.$color-bg-navbar;
+    position: sticky;
+    top: 0;
     z-index: 100;
     width: 100%;
 
     .navbar {
         flex: 1;
-        background-color: v.$color-bg-navbar !important;
+        position: relative;
         z-index: 100;
+        background-color: v.$color-bg-navbar;
     }
 }
 
-.navbar-nav .nav-link {
-    color: v.$color-text-dark !important;
+.navbar-search-container .navbar-nav .nav-link {
+    color: v.$color-text-dark;
     font-family: v.$font-primary;
     font-weight: 500;
-    padding: 10px 20px !important;
+    padding: 10px 20px;
     margin: 0 5px;
     border-radius: 10px;
     transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
     position: relative;
-    background-color: v.$color-btn-light !important;
+    background-color: v.$color-btn-light;
     border: none;
 
     &:hover {
-        transform: translateY(-5px);
-        background-color: v.$color-header !important;
-        color: v.$color-text-light !important;
+        transform: translateY(-2px);
+        background-color: v.$color-header;
+        color: v.$color-text-light;
         box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
     }
 
     &.active {
-        background-color: v.$color-header !important;
-        color: v.$color-text-light !important;
+        background-color: v.$color-header;
+        color: v.$color-text-light;
 
         &:hover {
-            transform: translateY(-5px);
-            background-color: v.$color-header !important;
+            transform: translateY(-2px);
+            background-color: v.$color-header;
             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
         }
     }
